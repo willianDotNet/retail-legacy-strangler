@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ModernCatalogApi/ModernCatalogApi.csproj" />
+    <Project Path="src/StranglerProxy/StranglerProxy.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Strangler.Tests/Strangler.Tests.csproj" />
+  </Folder>
+</Solution>

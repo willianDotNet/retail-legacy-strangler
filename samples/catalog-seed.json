@@ -1,0 +1,42 @@
+[
+  {
+    "sku": "AUR-1001",
+    "name": "Cafeteira Expresso Aurora Inox",
+    "category": "Eletroportáteis",
+    "price": 499.90,
+    "stock": 24,
+    "active": true
+  },
+  {
+    "sku": "AUR-1002",
+    "name": "Fone Bluetooth Noise Cancelling",
+    "category": "Áudio",
+    "price": 349.00,
+    "stock": 42,
+    "active": true
+  },
+  {
+    "sku": "AUR-1003",
+    "name": "Teclado Mecânico Compacto ABNT2",
+    "category": "Periféricos",
+    "price": 279.50,
+    "stock": 18,
+    "active": true
+  },
+  {
+    "sku": "AUR-1004",
+    "name": "Monitor Ultrawide 29 Polegadas",
+    "category": "Monitores",
+    "price": 1299.00,
+    "stock": 9,
+    "active": true
+  },
+  {
+    "sku": "AUR-1005",
+    "name": "Mochila Executiva Impermeável",
+    "category": "Acessórios",
+    "price": 189.90,
+    "stock": 55,
+    "active": true
+  }
+]
